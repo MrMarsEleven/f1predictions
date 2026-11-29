@@ -192,6 +192,33 @@ RACE_DRIVER_OVERRIDES = {
             "team": "Haas"
         },
     ],
+
+    "Las Vegas GP | Formula 1 Heineken Las Vegas Grand Prix": [
+        {"driver": "Esteban Ocon", "type": "out"},
+        {
+            "driver": "Rafael Câmara",
+            "type": "in",
+            "team": "Haas"
+        },
+    ],
+
+    "Qatar GP | Formula 1 Qatar Airways Qatar Grand Prix": [
+        {"driver": "Esteban Ocon", "type": "out"},
+        {
+            "driver": "Rafael Câmara",
+            "type": "in",
+            "team": "Haas"
+        },
+    ],
+
+    "Abu Dhabi GP | Formula 1 Etihad Airways Abu Dhabi Grand Prix": [
+        {"driver": "Esteban Ocon", "type": "out"},
+        {
+            "driver": "Rafael Câmara",
+            "type": "in",
+            "team": "Haas"
+        },
+    ],
 }
 
 
